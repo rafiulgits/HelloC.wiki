@@ -99,3 +99,30 @@ Return | Condition
     strupr(s); // convert all characters to upper case
     strlwr(s); // convert all characters to lower case
 ```
+
+##### String tokenization 
+```c
+    char data[] = "Hello, Wow! What???? Hey.... 'good', i say; no:"; // define the source string
+    const char delim[] = " ,.;:?!'"; // define the tokens delimiter
+
+    char *token = strtok(data, delim); // starting iteration with pointer
+
+    while(token != NULL)
+    {
+        puts(token);
+
+        // to walk through all the available tokens in data string
+        token = strtok(NULL, delim); // iterate on previous data source
+    }
+    /*
+        Hello
+        Wow
+        What
+        Hey
+        good
+        i
+        say
+        no
+    */
+
+```
