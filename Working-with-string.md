@@ -1,4 +1,4 @@
-### C language support string operation functionality defined in ```#indclude<string.h>```
+### C language support string operation functionality defined at `string.h`
 ##### Define a string
 There are two way to define a string in c. One is as a pointer another is character array
 ```c
