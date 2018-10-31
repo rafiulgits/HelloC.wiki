@@ -49,3 +49,8 @@ use `*` before the pointer name. To access the location just use the variable na
     printf("Character memory: %d, value: %c \n",char_point1,*char_point1);
 
 ```
+If a pointer locate a variable location then what is the location of the pointer itself? To access the location of a pointer itself simply use`&` sign before the pointer name. So in briefly for a pointer `p` value of the pointer `*p`,
+location of the pointer itself `&p` and the location the pointer point is `p`.
+On the other hand for a variable `v` value of the variable is `v` and address of the variable is `&v`.
+***
+#### [A simple C code about pointer](https://gist.github.com/rafiulgits/1a6e26616b471fef0cc55ac0807c9704)
