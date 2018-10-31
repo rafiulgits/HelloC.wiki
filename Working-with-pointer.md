@@ -18,3 +18,5 @@ Remember when C program take input from user from console it use a function scan
 ```
 why scanf use '&' sign before the variable name?
 This indicate that take the value and store it in `&x` location.
+
+***
