@@ -20,3 +20,32 @@ why scanf use '&' sign before the variable name?
 This indicate that take the value and store it in `&x` location.
 
 ***
+To define a pointer use '*' simple before the variable name.
+```c
+    int *int_point1; // define a pointer of an integer
+    float *float_point1; // define a pointer of an float
+    char *char_point1; // define a pointer of an character
+```
+##### How to copy assign location for a defined pointer
+`&variable_name` return the location of this variable; so assign this to another pointer. To access the value of a pointer
+use `*` before the pointer name. To access the location just use the variable name.
+```c
+    int int_var1 = 10; // define an integer
+    float float_var1 = 98.23423; // define a floating
+    char char_var1 = 'U'; // define a character
+
+    int *int_point1; // define a pointer of an integer
+    float *float_point1; // define a pointer of an float
+    char *char_point1; // define a pointer of an character
+
+
+    /// assign the location of particular pointer
+    int_point1 = &int_var1;
+    float_point1 = &float_var1;
+    char_point1 = &char_var1;
+
+    printf("Integer memory: %d, value: %d \n",int_point1,*int_point1);
+    printf("Float memory: %d, value: %.2f \n",float_point1,*float_point1);
+    printf("Character memory: %d, value: %c \n",char_point1,*char_point1);
+
+```
