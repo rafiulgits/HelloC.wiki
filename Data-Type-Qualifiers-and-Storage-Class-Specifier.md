@@ -16,8 +16,9 @@
 
 #### `Local variable`
 Variable that hasn't any reference outside of the block. Local variable can override the same variable name in locally.
+Local variables are initialize with garbage value.
 #### `Global variable`
-Variable those are available for any block of the code file. Generally global variable are defined at top most section of the code file. But it can be define any where else in code file.
+Variable those are available for any block of the code file. Generally global variable are defined at top most section of the code file. But it can be define any where else in code file. Global variables are initialize with 0(integer) or NULL(characters)
 ```c
 #include <stdio.h>
 
@@ -112,3 +113,14 @@ int main()
 }
 char s[] = "Hello";
 ```
+##### `extern` checking sequence `current file -> other files of ame project`
+
+#### `static`
+##### `static variables are initial with zero`
+Variables declared with `static` are the parmanent variable of their block or file. General local variables are predefined as `auto` which indicate that the variable will create and release in a block each time the block called and act like a fresh declared value.
+
+When a `local` variable assigned with `static` keyword the variable parmently declared for this local block and each time it can remember its previous value. 
+```c
+```
+Each time `x` initialize with a same garbage value and
+
