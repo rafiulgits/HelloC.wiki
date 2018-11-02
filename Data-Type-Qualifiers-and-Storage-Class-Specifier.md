@@ -121,6 +121,75 @@ Variables declared with `static` are the parmanent variable of their block or fi
 
 When a `local` variable assigned with `static` keyword the variable parmently declared for this local block and each time it can remember its previous value. 
 ```c
-```
-Each time `x` initialize with a same garbage value and
+#include <stdio.h>
 
+void func()
+{
+    int x = 0; // initialize x as a local value with 0
+    printf("Init: %d\n",x); // print the  initial value
+    x = x + 10; // update value by adding 10
+    printf("Update: %d\n",x); // print the updated value
+    return;
+}
+
+int main()
+{
+    /// calling the function 3 times
+    func();
+    func();
+    func();
+
+    return 0;
+}
+/*
+    outputs:
+    ---------
+    Init: 0
+    Update: 10
+    Init: 0
+    Update: 10
+    Init: 0
+    Update: 10
+*/
+```
+When x is defined as a local value then every time the program call the `func` it will create a new `x` with initial value `0` and updated `10`. After a single `func` call executed `x` will release as garbage value.
+
+
+###### using `static`
+```c
+#include <stdio.h>
+
+void func()
+{
+    static int x = 0; // initialize x as a locally global value with 0
+    printf("Init: %d\n",x); // print the  initial value
+    x = x + 10; // update value by adding 10 with previous updated 'x'
+    printf("Update: %d\n",x); // print the updated value
+    return;
+}
+
+int main()
+{
+    /// calling the function 3 times
+    func();
+    func();
+    func();
+
+    return 0;
+}
+/*
+    outputs:
+    ---------
+    Init: 0
+    Update: 10
+    Init: 10
+    Update: 20
+    Init: 20
+    Update: 30
+*/
+
+```
+When a local variable defined with `static` it will act like locally global value, that means each time the `func` call for execution it will remember the previous updated value of the `x` and assign it to current call initial value and never release the `x` till the program alive.
+
+
+When a global variable assigned with `static` that means this variable can't be accessed by other file as `extern` storage. Simply this is the private variable for data for its file (concept of OOP). 
