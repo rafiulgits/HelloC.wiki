@@ -193,3 +193,11 @@ When a local variable defined with `static` it will act like locally global valu
 
 
 When a global variable assigned with `static` that means this variable can't be accessed by other file as `extern` storage. Simply this is the private variable for data for its file (concept of OOP). 
+
+
+#### `auto`
+`auto` storage type only for local variables, this can't be use with a global one. `auto` is simply opposite of the `locally global` or `static` for local variables. `auto` refer that a variable will create freshly and release after its block code executed each time. Formally all the local variables are defined with `auto` which assigned by the compiler; so, programmer doesn't need to assign it every time. 
+```c
+    int x = 10; // define x implicitly auto
+    auto int y = 20; // define y explicitly auto
+```
