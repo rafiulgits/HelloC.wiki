@@ -201,3 +201,16 @@ When a global variable assigned with `static` that means this variable can't be 
     int x = 10; // define x implicitly auto
     auto int y = 20; // define y explicitly auto
 ```
+
+
+#### `register`
+`register` keyword allow to store a variable in `CPU register` instead of `RAM` for fast access. Generally counter and commonly access variables are stored in register. As for this keyword variable stored in CPU register, those variable doesn't have any memory location or pointer. Because they are not in memory.
+```c
+    register int i; // counter index store in register
+    for(i=0; i<10; i++){
+        printf("%d ",i);
+    }
+```
+Register can store only `integer`, `character` and `pointer`. So careful before use, as because for other variable types the variable doesn't actually stored in `register`. Although CPU has a limited number `register`, when register classified variables are overloaded c compiler doesn't store overloaded variables. So, don;t worry about any error, c compiler will handle all this stuffs
+
+# :sunglasses:
