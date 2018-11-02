@@ -67,3 +67,19 @@ void func()
 */
 
 ```
+
+***
+### Type Qualifier
+#### `const` generally declare for global variable; this state that this variable can't be changed by program or program code. 
+
+```c
+const int month = 30;
+```
+#### `volatile` keyword assign for indicate that a variable can change by the system. A `const` variable also assign with `volatile`. 
+
+```c
+const volatile int port = 1202; // constant port address that can be changed by the system
+```
+***
+### Storage Class Specifier
+#### `extern`
