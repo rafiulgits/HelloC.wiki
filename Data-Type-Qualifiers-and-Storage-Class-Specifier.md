@@ -82,4 +82,33 @@ const volatile int port = 1202; // constant port address that can be changed by 
 ```
 ***
 ### Storage Class Specifier
-#### `extern`
+ * `A declaretion declare the name and the type of an object`
+ * `A definition cause the storage to be allocated for the object` 
+`object may have many declaration but there can be only one definition.`
+#### `extern` 
+The principal of `extern` is to specify that an object is declared with external linkage elsewhere in the program. Variable may be defined letter in the same code file (globally) or any other file of the program (Project files).
+
+##### `illigle or garbage:`
+```c
+#include <stdio.h>
+
+int main()
+{
+    char s[];
+    puts(s);
+    return 0;
+}
+char s[] = "Hello";
+```
+##### `correct:`
+```c
+#include <stdio.h>
+
+int main()
+{
+    extern char s[];
+    puts(s);
+    return 0;
+}
+char s[] = "Hello";
+```
